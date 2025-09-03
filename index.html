@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GTC Trading Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              // Light Theme
+              'brand-bg': '#FFFFFF',
+              'brand-secondary': '#F3F4F6',
+              'brand-tertiary': '#E5E7EB',
+              'brand-border': '#D1D5DB',
+              'brand-text': '#111827',
+              'brand-text-secondary': '#6B7280',
+
+              // Dark Theme
+              'brand-dark-bg': '#0D1117',
+              'brand-dark-secondary': '#161B22',
+              'brand-dark-tertiary': '#21262D',
+              'brand-dark-border': '#30363D',
+              'brand-dark-text': '#C9D1D9',
+              'brand-dark-text-secondary': '#8B949E',
+              
+              // Shared Colors
+              'brand-green': '#28A745',
+              'brand-red': '#DC3545',
+              'brand-blue': '#3B82F6',
+            },
+          }
+        }
+      }
+    </script>
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "lightweight-charts": "https://aistudiocdn.com/lightweight-charts@^5.0.8"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-bg dark:bg-brand-dark-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

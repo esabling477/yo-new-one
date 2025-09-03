@@ -1,0 +1,5 @@
+{
+  "name": "GTC Trading Platform",
+  "description": "A modern, responsive cryptocurrency trading dashboard built with React, TypeScript, and Tailwind CSS. It features a live market overview, a detailed charting interface, and a trade execution panel, inspired by professional trading platforms.",
+  "requestFramePermissions": []
+}
